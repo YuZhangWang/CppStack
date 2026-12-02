@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/50Stack` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppStack`](https://github.com/YuZhangWang/CppStack) |
-| 配套博客 | [Stack](https://yuzhang.wang/project-cpp-stack/) |
+| 配套博客 | [Stack](https://yuzhang.wang/238-cpp-stack/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ Stack::Stack()
 
 ## 相关文章
 
-- 博客文章：[Stack](https://yuzhang.wang/project-cpp-stack/)
+- 博客文章：[Stack](https://yuzhang.wang/238-cpp-stack/)
 - GitHub 仓库：[CppStack](https://github.com/YuZhangWang/CppStack)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
